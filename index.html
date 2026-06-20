@@ -30,8 +30,8 @@
   [data-theme="light"] {
     --bg:    #f4f3ee;
     --text:  #0a0a08;
-    --muted: rgba(10,10,8,0.5);
-    --dim:   rgba(10,10,8,0.25);
+    --muted: rgba(10,10,8,0.65);
+    --dim:   rgba(10,10,8,0.45);
     --green: #16a34a;
     --bdr:   rgba(0,0,0,0.1);
     --bdr-h: rgba(0,0,0,0.3);
@@ -150,20 +150,20 @@
   }
   .nav-center {
     position: absolute; left: 50%; transform: translateX(-50%);
-    font-size: .5rem; letter-spacing: 8px; color: rgba(255,255,255,.25); text-transform: uppercase;
+    font-size: .5rem; letter-spacing: 8px; color: var(--dim); text-transform: uppercase;
   }
   @media (max-width: 680px) { .nav-center { display: none; } }
   .nav-r { display: flex; align-items: center; gap: 6px; }
   .nav-links { list-style: none; display: flex; align-items: center; }
   .nav-links a {
     font-size: .6rem; letter-spacing: 3px; text-decoration: none;
-    color: rgba(255,255,255,.4); text-transform: uppercase;
+    color: var(--muted); text-transform: uppercase;
     padding: 0 14px; transition: color .2s;
   }
   .nav-links a:hover { color: var(--text); }
   .nsep { color: var(--green); font-size: .55rem; }
   .ibtn {
-    background: none; border: 1px solid var(--bdr); color: rgba(255,255,255,.35);
+    background: none; border: 1px solid var(--bdr); color: var(--muted);
     cursor: pointer; font-family: var(--font); font-size: .55rem;
     letter-spacing: 2px; padding: 5px 10px; transition: all .2s; margin-left: 8px;
   }
@@ -196,7 +196,7 @@
     padding: 0 20px; pointer-events: none;
   }
   .hud-l, .hud-r { display: flex; align-items: center; gap: 20px; }
-  .hud-item { font-size: .47rem; letter-spacing: 3px; color: rgba(255,255,255,.18); text-transform: uppercase; }
+  .hud-item { font-size: .47rem; letter-spacing: 3px; color: var(--dim); text-transform: uppercase; }
   .hud-item.g { color: var(--green); }
   .hdot { display: inline-block; width: 5px; height: 5px; border-radius: 50%; background: var(--green); margin-right: 6px; animation: pulse 2s infinite; }
   @keyframes pulse { 0%,100%{opacity:1} 50%{opacity:.2} }
